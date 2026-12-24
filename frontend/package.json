@@ -1,0 +1,22 @@
+{
+  "name": "identity-access-dashboard",
+  "version": "1.0.0",
+  "description": "Human-user audit dashboard",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/metrics.test.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "vite": "6.4.6"
+  },
+  "private": true
+}
